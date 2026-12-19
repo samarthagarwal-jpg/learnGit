@@ -1,4 +1,4 @@
 # learnGit
 Learning Git &amp; GitHub
 <br>
-Author - Samarth
+Author - Samarth Agarwal
